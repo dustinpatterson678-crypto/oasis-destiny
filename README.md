@@ -28,3 +28,6 @@ A fan project. **This repository holds no game files.** You need a disc image of
 ## Legal
 Kingdom Hearts is the property of its owners; this project is not affiliated with them. It contains only original code
 (MIT, see oasis-ps2) and needs your own legally made copy of the game.
+
+## Report a bug
+Found something we missed? [Report it here](https://github.com/dustinpatterson678-crypto/oasis-destiny/issues/new?template=bug_report.yml). Never attach game files or saves.
